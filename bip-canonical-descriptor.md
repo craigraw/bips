@@ -7,6 +7,7 @@
   Type: Specification
   Assigned: ?
   License: BSD-2-Clause
+  Discussion: 2026-12-01: https://groups.google.com/g/bitcoindev/c/RAgajcn-gp4
   Requires: 327, 341, 379, 380, 381, 382, 383, 384, 385, 386, 387, 389, 390, 392, 393, 394
 ```
 
@@ -31,12 +32,12 @@ This BIP is licensed under the BSD 2-clause license.
 
 ## Motivation
 
-For any wallet that is not single-signature, the output script descriptor is the backup. It is
-printed, engraved, photographed as a QR code, and handed to people who will need it long after the
-software that produced it has been replaced. Users are routinely asked to compare one against
-another: to check that a restored wallet matches the original, that each participant in a multisig
-holds the same wallet, or that a descriptor recovered from an heir's records is the one that was
-written down.
+For any wallet that is not single-signature, the output script descriptor is an essential part of
+the backup. It is printed, engraved, photographed as a QR code, and handed to people who will need
+it long after the software that produced it has been replaced. Users are routinely asked to compare
+one against another: to check that a restored wallet matches the original, that each participant in
+a multisig holds the same wallet, or that a descriptor recovered from an heir's records is the one
+that was written down.
 
 Descriptors do not currently support that use. The same wallet has many valid textual
 representations, differing in such things as the hardened derivation marker, the case of
